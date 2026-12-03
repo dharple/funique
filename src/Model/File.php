@@ -119,8 +119,6 @@ class File extends Summable
 
     /**
      * Returns the Directory associated with this file.
-     *
-     * @return Directory
      */
     public function getDirectory(): Directory
     {
