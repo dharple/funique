@@ -90,10 +90,8 @@ class FuniqueCommand extends Command
 
     /**
      * Configures funique.
-     *
-     * @return void
      */
-    protected function configure()
+    protected function configure(): void
     {
         $this
             ->addOption('checksum', null, InputOption::VALUE_REQUIRED, 'the checksum algorithm to use', 'sha512')

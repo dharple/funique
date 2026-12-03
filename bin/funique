@@ -31,7 +31,7 @@ try {
     $application = new Application('funique', '1.2.0-dev');
     $application->setCatchExceptions(false);
     $command = new FuniqueCommand();
-    $application->add($command);
+    $application->addCommand($command);
     $application->setDefaultCommand($command->getName(), true);
     $application->run();
 } catch (Exception $e) {
