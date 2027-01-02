@@ -36,7 +36,7 @@ box compile
 cd dist
 box verify funique.phar
 gpg -a --detach-sign funique.phar
-gpg --verify funique.phar.asc 
+gpg --verify funique.phar.asc
 ```
 
 6. Create a new release on GitHub, using the raw contents of the CHANGELOG, and
