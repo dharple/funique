@@ -11,17 +11,17 @@
     ],
     "require": {
         "php": "^8.3",
-        "symfony/console": "^7.4.24",
-        "symfony/flex": "^2.11.0"
+        "symfony/console": "^7.4.27",
+        "symfony/flex": "^2.12.0"
     },
     "require-dev": {
         "outsanity/phpcs": "^1.1.1",
-        "phpstan/phpstan": "^2.2.2",
-        "phpunit/phpunit": "^12.5.29",
-        "ramsey/uuid": "^4.9.2",
-        "rector/rector": "^2.4.5",
-        "symfony/dotenv": "^7.4.18",
-        "symfony/filesystem": "^7.4.25"
+        "phpstan/phpstan": "^2.4.1",
+        "phpunit/phpunit": "^12.5.52",
+        "ramsey/uuid": "^4.10.0",
+        "rector/rector": "^2.9.8",
+        "symfony/dotenv": "^7.4.27",
+        "symfony/filesystem": "^7.4.27"
     },
     "config": {
         "optimize-autoloader": true,
