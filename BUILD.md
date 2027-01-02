@@ -41,7 +41,8 @@ gpg --verify funique.phar.asc
 
 6. Create a new release on GitHub, using the raw contents of the CHANGELOG, and
    attaching the phar and signature.
-7. Play [The Prisoning: Fletcher's Quest].
+7. Confirm SHA256 sums on GitHub match original phar and signature.
+8. Play [The Prisoning: Fletcher's Quest].
 
 ## Post-Release
 
